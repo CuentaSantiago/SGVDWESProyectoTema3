@@ -20,6 +20,9 @@
                 border-radius: 10px;
                 p { font-weight: bold; }
             }
+            input[type="text"], input[type="number"], input[type="date"]{
+                background-color: #FFFFE0;
+            }
             footer{
                 background-color: black; text-align: center; align-content: center;
                 height: 50px; color: white; margin-top: 20%;
@@ -33,7 +36,6 @@
             <h2>Ejercicio 23</h2>
         </nav>
         <main>
-        <h1><a href='../indexProyectoTema3.php'>volver</a></h1>
             <div class="ejercicio">
                 <?php
                     ini_set('display_errors', 1);
@@ -85,6 +87,8 @@
                     // Tratamiento del formulario
                     if($entradaOk){
                         //En caso de que el formulario haya sido rellenado de manera correcta.
+                        $server=$_SERVER['PHP_SELF'];
+                        echo "<h2><a href=$server><h3>volver al formulario</h3></a></h2>"; //Para hacer el formulario otra vez
 
                         $aRespuestas['nombre'] = $_POST['Inombre'];       // Añadir al campo nombre el valor enviado desde el formulario.
                         $aRespuestas['fecha'] = $_POST['fechaN'];         // Añadir al campo fecha el valor introducido en el formulario.

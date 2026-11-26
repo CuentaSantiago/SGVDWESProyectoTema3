@@ -6,6 +6,11 @@
         <title>Ejercicio 24</title>
         <link rel="stylesheet" type="text/css" href="webroot/css/estilos.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <style>
+            input[type="text"], input[type="number"], input[type="date"]{
+                background-color: #FFFFE0;
+            }
+        </style>
     </head>
     <body>
         <nav>
@@ -13,7 +18,6 @@
             <h2>Ejercicio 24</h2>
         </nav>
         <main>
-        <h1><a href='../indexProyectoTema3.php'>volver</a></h1>
             <div class="ejercicio">
                 <?php
                     ini_set('display_errors', 1);
@@ -64,6 +68,8 @@
                     // Tratamiento del formulario
                     if($entradaOk){
                         //En caso de que el formulario haya sido rellenado de manera correcta.
+                        $server=$_SERVER['PHP_SELF'];
+                        echo "<h2><a href=$server><h3>volver al formulario</h3></a></h2>"; //Para hacer el formulario otra vez
 
                         $aRespuestas['nombre'] = $_POST['Inombre'];       // Añadir al campo nombre el valor enviado desde el formulario.
                         $aRespuestas['fecha'] = new DateTime($_POST['fechaN']);         // Añadir al campo fecha el valor introducido en el formulario como DatTime.

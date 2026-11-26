@@ -20,45 +20,35 @@
     </head>
     <body>
         <?php
-        $VariableString="Variable String";
-        $VariableBoolean=true;
-        $VariableInteger=10;
-        $VariableFloat=10.5;
-        echo "<details>";
-        echo "<summary>echo</summary>";
+        $VariableString="Variable String";// Variable String declarada
+        $VariableBoolean=true;// Variable Boolean declarada
+        $VariableInteger=10;// Variable Integer declarada
+        $VariableFloat=10.5;// Variable Float declarada
+        echo "<h2>echo</h2>";// Mostrando en echo
         echo "<p>La variable String ".'$VariableString'." contiene $VariableString<br>";
         echo "La variable Int ".'$VariableInteger'." contiene $VariableInteger<br>";
         echo "La variable Float ".'$VariableFloat'." contiene $VariableFloat<br>";
         echo "La variable Boolean ".'$VariableBoolean'." contiene $VariableBoolean</p>";
-        echo "</details>";
-        print("<details>");
-        print("<summary>print</summary>");
+        print("<h2>print</h2>");// Mostrando en print
         print("<p>La variable String ".'$VariableString'." contiene $VariableString<br>");
         print("La variable Int ".'$VariableInteger'." contiene $VariableInteger<br>");
         print("La variable Float ".'$VariableFloat'." contiene $VariableFloat<br>");
         print("La variable Boolean ".'$VariableBoolean'." contiene $VariableBoolean</p>");
-        print("</details>");
-        print("<details>");
-        printf("<summary>printf</summary>") ;
+        printf("<h2>printf</h2>") ;// Mostrando en printf
         printf("<p>La variable String ".'$VariableString'." contiene $VariableString<br>");
         printf("La variable Int ".'$VariableInteger'." contiene $VariableInteger<br>");
         printf("La variable Float ".'$VariableFloat'." contiene $VariableFloat<br>");
         printf("La variable Boolean ".'$VariableBoolean'." contiene $VariableBoolean</p>");
-        printf("</details>");
-        sprintf("<details>");
-        sprintf("<summary>sprintf</summary>");
+        sprintf("<h2>sprintf</h2>");// Mostrando en sprintf
         sprintf("<p>La variable String ".'$VariableString'." contiene $VariableString<br>");
         sprintf("La variable Int ".'$VariableInteger'." contiene $VariableInteger<br>");
         sprintf("La variable Float ".'$VariableFloat'." contiene $VariableFloat<br>");
         sprintf("La variable Boolean ".'$VariableBoolean'." contiene $VariableBoolean</p>");
-        sprintf("</details>");
-        print_r("<details>");
-        print_r("<summary>print_r</summary>");
+        print_r("<h2>print_r</h2>");// Mostrando en print_r
         print_r("<p>La variable String ".'$VariableString'." contiene $VariableString<br>");
         print_r("La variable Int ".'$VariableInteger'." contiene $VariableInteger<br>");
         print_r("La variable Float ".'$VariableFloat'." contiene $VariableFloat<br>");
         print_r("La variable Boolean ".'$VariableBoolean'." contiene $VariableBoolean</p>");
-        print_r("</details>");
         ?>
         <footer>
             <p><time datetime="2026-09-14">2026-2027</time> IES LOS SAUCES. ©Todos los derechos reservados</p>

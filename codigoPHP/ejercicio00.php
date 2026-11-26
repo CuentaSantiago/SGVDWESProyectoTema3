@@ -25,7 +25,7 @@
         <?php
         echo "<h1>Hola Mundo</h1>";
         echo "<h2><a href='../indexProyectoTema3.php'>volver</a></h2>";
-        phpinfo();
+        phpinfo();//Muestra informacion sobre la configuración de PHP
         ?>
         <footer>
             <p><time datetime="2026-09-14">2026-2027</time> IES LOS SAUCES. ©Todos los derechos reservados</p>
